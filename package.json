@@ -1,6 +1,7 @@
 {
   "name": "@disputeiq/template-web",
   "version": "0.1.0",
+  "description": "Reference React 19 + TypeScript + Vite frontend template for DisputeIQ web applications",
   "private": true,
   "type": "module",
   "scripts": {
